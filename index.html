@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Skin Care | Tips and Routine</title>
+<meta name="description" content="Glow Skin Care website - daily skin care routine, skin type test and simple tips for healthy glowing skin. Made by Muskan, ITI COPA.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+html{scroll-behavior:smooth}
+body{background:#fff5f7;color:#4a2b35}
+header{background:#8e3a5b;color:#fff;padding:18px;text-align:center;position:sticky;top:0}
+header b{font-size:24px;font-family:Georgia,serif}
+header .sub{color:#ffd6e3;font-size:13px;margin:5px 0 12px}
+nav a{color:#fff;text-decoration:none;border:1px solid #ffd6e3;border-radius:20px;padding:7px 14px;margin:3px;display:inline-block;font-size:14px}
+.hero{padding:44px 24px;text-align:center;background:#ffe3ec}
+.hero .emoji{font-size:64px}
+h1{font-family:Georgia,serif;font-size:38px;color:#8e3a5b;margin:12px 0}
+.hero p{color:#7a5561;line-height:1.7;max-width:600px;margin:auto}
+section{padding:32px 24px;max-width:820px;margin:auto}
+h2{font-family:Georgia,serif;font-size:29px;color:#8e3a5b;margin-bottom:18px}
+.card{background:#fff;border:1px solid #f3cdd9;border-top:5px solid #e77aa2;border-radius:16px;padding:22px;margin-bottom:16px;box-shadow:0 5px 14px rgba(0,0,0,.06)}
+.card h3{color:#8e3a5b;margin-bottom:8px;font-size:20px}
+.card p,.card li{color:#7a5561;line-height:1.7}
+.card li{margin-left:20px;margin-bottom:6px}
+input,select{width:100%;padding:14px;border:2px solid #e77aa2;border-radius:12px;font-size:16px;margin-bottom:14px;background:#fff}
+label{font-weight:bold;color:#8e3a5b;display:block;margin-bottom:6px}
+button{background:#8e3a5b;color:#fff;border:none;padding:14px 24px;border-radius:30px;font-size:16px;width:100%}
+.result{background:#8e3a5b;color:#fff;border-radius:16px;padding:22px;text-align:center;margin-top:16px;font-size:17px;line-height:1.7}
+.result b{color:#ffd6e3;font-size:24px}
+footer{background:#8e3a5b;color:#ffd6e3;text-align:center;padding:26px;line-height:1.8}
+footer b{color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+<b>🌸 Glow Skin Care</b>
+<div class="sub">Simple Tips for Healthy, Glowing Skin</div>
+<nav><a href="#routine">Daily Routine</a><a href="#test">Skin Type Test</a><a href="#tips">Tips</a><a href="#food">Food</a></nav>
+</header>
+
+<div class="hero">
+<div class="emoji">✨</div>
+<h1>Healthy Skin, Happy You</h1>
+<p>Good skin does not need costly products. Clean face, enough water, good sleep and daily care are enough. This website gives a simple routine that every girl can follow at home.</p>
+</div>
+
+<section id="routine">
+<h2>Daily Skin Care Routine</h2>
+<div class="card"><h3>🌅 Morning Routine</h3><ul>
+<li><b>Step 1 - Face Wash:</b> Wash face with plain water or a gentle face wash.</li>
+<li><b>Step 2 - Moisturizer:</b> Apply a light cream so skin does not become dry.</li>
+<li><b>Step 3 - Sunscreen:</b> Apply sunscreen before going out in the sun. This is the most important step.</li>
+</ul></div>
+<div class="card"><h3>🌙 Night Routine</h3><ul>
+<li><b>Step 1 - Cleaning:</b> Wash the full day's dust and sweat from the face.</li>
+<li><b>Step 2 - Moisturizer:</b> Apply cream before sleeping.</li>
+<li><b>Step 3 - Sleep:</b> Sleep 7 to 8 hours. Less sleep makes dark circles.</li>
+</ul></div>
+</section>
+
+<section id="test">
+<h2>Find Your Skin Type</h2>
+<div class="card">
+<label>1. After washing face, after 1 hour your skin feels?</label>
+<select id="q1">
+<option value="">Choose answer</option>
+<option value="oily">Oily and shiny</option>
+<option value="dry">Dry and tight</option>
+<option value="normal">Soft and normal</option>
+</select>
+<label>2. Your forehead and nose become shiny?</label>
+<select id="q2">
+<option value="">Choose answer</option>
+<option value="oily">Yes, very shiny</option>
+<option value="dry">No, never</option>
+<option value="normal">Only a little</option>
+</select>
+<label>3. In winter your skin becomes?</label>
+<select id="q3">
+<option value="">Choose answer</option>
+<option value="oily">Still oily</option>
+<option value="dry">Very dry, white lines come</option>
+<option value="normal">Normal, no problem</option>
+</select>
+<button onclick="skinTest()">Show My Skin Type ✨</button>
+<div class="result" id="answer">Answer all 3 questions, then press the button 🌸</div>
+</div>
+</section>
+
+<section id="tips">
+<h2>Skin Care Tips</h2>
+<input type="text" id="search" placeholder="🔍 Search tip... type pimple, sun, water" onkeyup="searchTip()">
+<div class="card tip"><h3>😊 Pimple Tip</h3><p>Do not touch or press pimples with hands. Wash face twice a day, keep hair away from face, and change pillow cover every week.</p></div>
+<div class="card tip"><h3>☀️ Sun Tip</h3><p>Sun makes skin dark and dull. Use sunscreen, cover face with a dupatta or scarf, and try to avoid strong afternoon sun.</p></div>
+<div class="card tip"><h3>💧 Water Tip</h3><p>Drink 7 to 8 glasses of water every day. Water cleans the body from inside and skin looks fresh.</p></div>
+<div class="card tip"><h3>🧼 Face Wash Tip</h3><p>Wash face only 2 times a day, morning and night. Washing again and again makes skin dry and more oily.</p></div>
+<div class="card tip"><h3>💄 Makeup Tip</h3><p>Always remove makeup before sleeping. Sleeping with makeup blocks the skin and causes pimples.</p></div>
+</section>
+
+<section id="food">
+<h2>Food for Glowing Skin</h2>
+<div class="card"><ul>
+<li><b>Fruits:</b> Apple, papaya, orange and banana give vitamins.</li>
+<li><b>Green Vegetables:</b> Palak, methi and salad clean the blood.</li>
+<li><b>Curd and Milk:</b> Good for soft and healthy skin.</li>
+<li><b>Dry Fruits:</b> 4 to 5 almonds daily are enough.</li>
+<li><b>Avoid:</b> Too much oily food, cold drink and junk food.</li>
+</ul></div>
+<div class="card"><p><b>Note:</b> These are general home tips. If skin problem is big or does not get better, please see a doctor.</p></div>
+</section>
+
+<footer><b>🌸 Glow Skin Care</b><br>Made by Muskan, ITI COPA<br>Clean Skin, Healthy Skin, Happy Skin ✨</footer>
+
+<script>
+function skinTest(){
+  var a=document.getElementById("q1").value;
+  var b=document.getElementById("q2").value;
+  var c=document.getElementById("q3").value;
+  if(a==""||b==""||c==""){
+    document.getElementById("answer").innerHTML="Please answer all 3 questions first 😊";
+    return;
+  }
+  var oily=0,dry=0,normal=0;
+  var ans=[a,b,c];
+  for(var i=0;i<ans.length;i++){
+    if(ans[i]=="oily") oily++;
+    if(ans[i]=="dry") dry++;
+    if(ans[i]=="normal") normal++;
+  }
+  var msg="";
+  if(oily>=dry && oily>=normal){
+    msg="Your skin type is<br><b>Oily Skin</b><br>Use gel face wash, light moisturizer and do not use heavy cream. Wash face 2 times daily.";
+  }else if(dry>=normal){
+    msg="Your skin type is<br><b>Dry Skin</b><br>Use cream based moisturizer 2 times daily and drink more water. Avoid strong soap.";
+  }else{
+    msg="Your skin type is<br><b>Normal Skin</b><br>Your skin is balanced. Just follow daily routine and sunscreen.";
+  }
+  document.getElementById("answer").innerHTML=msg;
+}
+function searchTip(){
+  var word=document.getElementById("search").value.toLowerCase();
+  var tips=document.getElementsByClassName("tip");
+  for(var i=0;i<tips.length;i++){
+    if(tips[i].innerText.toLowerCase().includes(word)){
+      tips[i].style.display="block";
+    }else{
+      tips[i].style.display="none";
+    }
+  }
+}
+</script>
+</body>
+</html>
